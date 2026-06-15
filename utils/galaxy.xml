@@ -1,0 +1,295 @@
+<world>
+    <window width="1000" height="1900" />
+    <camera> 
+	    <position x="20" y="100" z="100" />
+	    <lookAt x="0" y="0" z="0" />
+	    <up x="0" y="1" z="0" /> <!-- optional, use these values as default-->
+        <projection fov="60" near="1" far="1000" /> <!-- optional, use these values as default-->
+    </camera>
+
+    <group>
+        <transform> 
+            <translate x="0" y="1" z="0" />
+        </transform>
+        <group> <!-- SOL-->
+            <transform> 
+                <rotate angle="0" x="0" y ="45" z = "0" />
+                <translate x="0" y="0" z="0" />
+                <scale x="10" y="10" z="10" />
+            </transform>
+			<models> 
+				<model file="big.3d" /> <!-- ./generator sphere 1 10 10 big.3d -->
+			</models>
+        </group><!-- SOL-->
+
+        <group><!-- Mercurio-->
+            <transform> 
+                <rotate angle="45" x="0" y ="1" z = "0" />
+                <translate x="20" y="0" z="0" />
+                <scale x="0.8" y="0.8" z="0.8" />
+            </transform>
+			<models> 
+				<model file="small.3d" /> <!-- ./generator sphere 1 10 10 small.3d -->
+			</models>
+        </group><!-- Mercurio-->
+
+        <group><!-- Venus-->
+            <transform> 
+                <rotate angle="195" x="0" y ="1" z = "0" />
+                <translate x="30" y="0" z="0" />
+                <scale x="1.4" y="1.4" z="1.4" />
+            </transform>
+			<models> 
+				<model file="small.3d" />
+			</models><!-- Venus-->
+        </group>
+
+        <group><!-- Terra-->
+            <transform> 
+                <rotate angle="-45" x="0" y ="1" z = "0" />
+                <translate x="40" y="0" z="0" />
+                <scale x="1.4" y="1.4" z="1.4" />
+            </transform>
+			<models> 
+				<model file="small.3d" />
+			</models>
+            <group><!-- Lua-->
+                <transform> 
+                    <rotate angle="45" x="0" y ="1" z = "0" />
+                    <translate x="2" y="0" z="0" />
+                    <scale x="0.4" y="0.4" z="0.4" />
+                </transform>
+		    	<models> 
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua-->
+        </group><!-- Terra-->
+
+        <group><!-- Marte-->
+            <transform> 
+                <rotate angle="225" x="0" y ="1" z = "0" />
+                <translate x="50" y="0" z="0" />
+                <scale x="1" y="1" z="1" />
+            </transform>
+			<models> 
+				<model file="small.3d" />
+			</models>
+            <group><!-- Lua Phobos-->
+                <transform> 
+                    <rotate angle="75" x="0" y ="1" z = "0" />
+                    <translate x="3" y="0" z="0" />
+                    <scale x="0.1" y="0.1" z="0.1" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Phobos-->
+            <group><!-- Lua Deimos-->
+                <transform> 
+                    <rotate angle="135" x="0" y ="1" z = "0" />
+                    <translate x="2" y="0" z="0" />
+                    <scale x="0.08" y="0.08" z="0.08" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Deimos-->
+        </group><!-- Marte-->
+
+        <group><!-- Jupiter-->
+            <transform> 
+                <rotate angle="-10" x="0" y ="1" z = "0" />
+                <translate x="70" y="0" z="0" />
+                <scale x="4" y="4" z="4" />
+            </transform>
+			<models> 
+				<model file="big.3d" />
+			</models>
+
+            <group><!-- Lua Io-->
+                <transform> 
+                    <rotate angle="0" x="0" y ="1" z = "0" />
+                    <translate x="1.3" y="0" z="0" />
+                    <scale x="0.08" y="0.08" z="0.08" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Io-->
+            <group><!-- Lua Europa-->
+                <transform> 
+                    <rotate angle="45" x="0" y ="1" z = "0" />
+                    <translate x="1.5" y="0" z="0" />
+                    <scale x="0.08" y="0.08" z="0.08" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Europa-->
+            <group><!-- Lua Ganimedes-->
+                <transform> 
+                    <rotate angle="180" x="0" y ="1" z = "0" />
+                    <translate x="1.8" y="0" z="0" />
+                    <scale x="0.16" y="0.16" z="0.16" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Ganimedes-->
+            <group><!-- Lua Callisto-->
+                <transform> 
+                    <rotate angle="225" x="0" y ="1" z = "0" />
+                    <translate x="2.2" y="0" z="0" />
+                    <scale x="0.16" y="0.16" z="0.16" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Callisto-->
+
+        </group><!-- Jupiter-->
+
+        <group><!-- Saturno-->
+            <transform> 
+                <rotate angle="165" x="0" y ="1" z = "0" />
+                <translate x="90" y="0" z="0" />
+                <scale x="3.5" y="3.5" z="3.5" />
+            </transform>
+			<models> 
+				<model file="big.3d" />
+			</models>
+            <group><!-- Lua Tita-->
+                <transform> 
+                    <rotate angle="90" x="0" y ="1" z = "0" />
+                    <translate x="2.2" y="0" z="0" />
+                    <scale x="0.2" y="0.2" z="0.2" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Tita-->
+            <group><!-- Lua Reia-->
+                <transform> 
+                    <rotate angle="90" x="0" y ="1" z = "0" />
+                    <translate x="1.2" y="0" z="0" />
+                    <scale x="0.05" y="0.05" z="0.05" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Reia-->
+            <group><!-- Lua Tetis-->
+                <transform> 
+                    <rotate angle="180" x="0" y ="1" z = "0" />
+                    <translate x="1.4" y="0" z="0" />
+                    <scale x="0.04" y="0.04" z="0.04" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Tetis-->
+            <group><!-- Lua Iapetus-->
+                <transform> 
+                    <rotate angle="180" x="0" y ="1" z = "0" />
+                    <translate x="1.6" y="0" z="0" />
+                    <scale x="0.05" y="0.05" z="0.05" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Iapetus-->
+            <group><!-- Lua Dione-->
+                <transform> 
+                    <rotate angle="180" x="0" y ="1" z = "0" />
+                    <translate x="1.8" y="0" z="0" />
+                    <scale x="0.04" y="0.04" z="0.04" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Dione-->
+        </group><!-- Saturno-->
+
+        <group><!-- Urano-->
+            <transform> 
+                <rotate angle="-15" x="0" y ="1" z = "0" />
+                <translate x="110" y="0" z="0" />
+                <scale x="3" y="3" z="3" />
+            </transform>
+			<models> 
+				<model file="big.3d" />
+			</models>
+            <group><!-- Lua Titania-->
+                <transform> 
+                    <rotate angle="0" x="0" y ="1" z = "0" />
+                    <translate x="1.6" y="0" z="0" />
+                    <scale x="0.05" y="0.05" z="0.05" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Titania-->
+            <group><!-- Lua Oberon-->
+                <transform> 
+                    <rotate angle="180" x="0" y ="1" z = "0" />
+                    <translate x="1.9" y="0" z="0" />
+                    <scale x="0.04" y="0.04" z="0.04" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Oberon-->
+            <group><!-- Lua Umbriel-->
+                <transform> 
+                    <rotate angle="30" x="0" y ="1" z = "0" />
+                    <translate x="2.2" y="0" z="0" />
+                    <scale x="0.03" y="0.03" z="0.03" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Umbriel-->
+        </group><!-- Urano-->
+
+        <group><!-- Netuno-->
+            <transform> 
+                <rotate angle="190" x="0" y ="1" z = "0" />
+                <translate x="130" y="0" z="0" />
+                <scale x="3" y="3" z="3" />
+            </transform>
+			<models> 
+				<model file="big.3d" />
+			</models>
+            <group><!-- Lua Tritao-->
+                <transform> 
+                    <rotate angle="180" x="0" y ="1" z = "0" />
+                    <translate x="1.9" y="0" z="0" />
+                    <scale x="0.07" y="0.07" z="0.07" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Tritao-->
+            <group><!-- Lua Proteu-->
+                <transform> 
+                    <rotate angle="-30" x="0" y ="1" z = "0" />
+                    <translate x="2.2" y="0" z="0" />
+                    <scale x="0.01" y="0.01" z="0.01" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Proteu-->
+            <group><!-- Lua Umbriel-->
+                <transform> 
+                    <rotate angle="135" x="0" y ="1" z = "0" />
+                    <translate x="2.5" y="0" z="0" />
+                    <scale x="0.01" y="0.01" z="0.01" />
+                </transform>
+		    	<models>
+		    		<model file="small.3d" />
+		    	</models>
+            </group><!-- Lua Umbriel-->
+        </group><!-- Netuno-->
+	</group>
+</world>
